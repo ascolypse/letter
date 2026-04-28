@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A letter</title>
+    <style>
+        body {
+            background-image: url("AMAzing.gif");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            background-attachment: fixed;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        
+        .content-box {
+            background: #ca7d7d;
+            width: 1250px;
+            padding: 250px;
+            text-align: center;
+            border: 4px solid #d5ebad;
+            border-radius: 20px;
+            box-shadow: 8px 8px 0px #302f2f;
+            font-family: "Courier New", monospace;
+            position: relative;
+            background-color: rgba(131, 72, 72, 0.9);
+        }
+
+        .inner.box {
+           background: #d46464;
+             position: absolute;
+             top: 350px;
+             left: 245px;
+             transform: translate(-50%, -50%);
+             width: 250px;
+             height: 200px;
+             background-color: rgba(236, 112, 112, 0.5);
+             border-radius: 25%;
+             display: flex;
+        }
+
+        .speech-bubble {
+    position: absolute;
+    background: #000000;
+    color: #FFFFFF;
+    font-family: Arial;
+    font-size: 20px;
+    line-height: 120px;
+    box-shadow: 5px 5px 2px 0px #A3A3A3;
+    text-align: center;
+    width: 1350px;
+    height: 450px;
+    right: 150px;
+    border-radius: 10px;
+    padding: 0px;
+    background-color: rgba(255, 131, 131, 0.699);
+}
+.speech-bubble:after {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 0;
+    z-index: 1;
+    border-style: solid;
+    border-width: 0 35px 20px 0;
+    border-color: transparent #ff8585b2 transparent transparent;
+    top: 20%;
+    left: -35px;
+    margin-top: -10px;
+}
+   
+ .scroll-box {
+            width: 1290px;
+            height: 400px;
+            overflow: auto;
+            border: 5px solid #000000;
+            padding: 10px;
+            position: absolute;
+            top: 250px;
+            left: 440px;
+            border-radius: 50px;
+        }
+
+        .scroll-box::-webkit-scrollbar {
+            width: 10px;
+            background: #fdf2f8;
+            border-radius: 10px;
+
+        }
+
+        .scroll-box::-webkit-scrollbar-thumb {
+            background-color: #f472b6;
+            border-radius: 10px;
+            border: 2px solid #fdf2f8;
+
+        }
+
+        .scroll-box::-webkit-scrollbar-thumb:hover {
+            background-color: #e778b0;
+        }
+
+.button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    border-radius: 15px;
+    position: absolute;
+    top: 520px;
+    left: 365px;
+}   
+
+.button img{
+    transform: translate(-50%, -50%);
+    text-align: center;
+    border-radius: 15px;
+    width: 250px;
+    height: 55px;
+}
+.button img:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    background-size: cover; 
+}
+
+.scroll-box h1 {
+            color: #13f813;
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-family: Georgia, serif;
+            opacity: 60%;
+        }
+
+        .scroll-box p {
+            color: #ffffff;
+            font-size: 1.1em;
+        }   
+    
+        .cat img{
+            position: absolute;
+            top: 620px;
+            left: 500px;
+            transform: translate(-50%, -50%);
+            width: 75px;
+        }
+
+        .miski img{
+            position: absolute;
+            top: 625px;
+            left: 1650px;
+            transform: translate(-50%, -50%);
+            width: 150px;
+        }
+
+        .border img{
+            position: absolute;
+            top: 550px;
+            left: 443px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            opacity: 85%;
+        }
+
+        .border2 img{
+            position: absolute;
+            top: 373px;
+            left: 443px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            opacity: 85%;
+        }
+
+        .border3 img{
+            position: absolute;
+            top: 170px;
+            left: 550px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border4 img{
+            position: absolute;
+            top: 170px;
+            left: 728px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+        
+        .border5 img{
+            position: absolute;
+            top: 170px;
+            left: 906px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border6 img{
+            position: absolute;
+            top: 170px;
+            left: 1084px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border7 img{
+            position: absolute;
+            top: 170px;
+            left: 1261px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border8 img{
+            position: absolute;
+            top: 170px;
+            left: 1439px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border9 img{
+            position: absolute;
+            top: 170px;
+            left: 1617px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border10 img{
+            position: absolute;
+            top: 588px;
+            left: 550px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border11 img{
+            position: absolute;
+            top: 588px;
+            left: 728px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border12 img{
+            position: absolute;
+            top: 588px;
+            left: 906px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border13 img{
+            position: absolute;
+            top: 588px;
+            left: 1084px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border14 img{
+            position: absolute;
+            top: 588px;
+            left: 1261px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border15 img{
+            position: absolute;
+            top: 588px;
+            left: 1439px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border16 img{
+            position: absolute;
+            top: 588px;
+            left: 1617px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            transform:  rotate(90deg);
+            opacity: 85%;
+        }
+
+        .border17 img{
+            position: absolute;
+            top: 550px;
+            left: 1755px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            opacity: 85%;
+        }
+
+        .border18 img{
+            position: absolute;
+            top: 373px;
+            left: 1755px;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            opacity: 85%;
+
+        }
+
+        .corner1 img{
+            position: absolute;
+            top: 295px;
+            left: 480px;
+            transform: translate(-50%, -50%);
+            opacity: 85%;
+            height: 100px;
+        }
+        .corner2 img{
+            position: absolute;
+            top: 590px;
+            left: 430px;
+            transform: rotate(270deg);
+            opacity: 85%;
+            height: 100px;
+        }
+
+        .corner3 img{
+            position: absolute;
+            top: 290px;
+            left: 1720px;
+            transform: translate(-50%, -50%);
+            opacity: 85%;
+            height: 100px;
+            display: flex;
+        }
+        
+        .corner4 img{
+            position: absolute;
+            top: 590px;
+            left: 1665px;
+            transform: translate(-50%, -50%);
+            opacity: 85%;
+            height: 100px;
+            transform: rotate(90deg);
+            display: flex;
+        }
+
+        .scroll-box h1 {
+            color: #0a110a;
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            display: flex;
+            justify-content: center;
+        }
+        .nya img{
+            position: absolute;
+            top: 300px;
+            left: 730px;
+            transform: translate(-50%, -50%);
+            width: 250px;
+            opacity: 85%;
+
+        }
+
+.nya2 img{
+            position: absolute;
+            top: 244px;
+            left: 1340px;
+            transform: scaleX(-1);
+            width: 250px;
+            opacity: 85%;;
+        }
+
+        
+
+   </style>
+</head>
+<body>
+    <div class="content-box"> </div>
+
+    <div class="inner box">
+        <img src="Images/481161199_1866117094204930_1553599589769694255_n.jpg" alt="box-image" style="width: 100%; height: 100%; border-radius: 25%;">
+    </div>
+       
+    <div class="speech-bubble">
+    </div>
+    
+
+    <div class="scroll-box">
+        <h1 style="color: rgb(240, 226, 106);">a very special letter</h1>
+        <hr>
+        <p>Dear Unc/Nadine</p>
+        <p>I’ve been starting to like you more than I expected. At first, I thought I was just infatuated, but it really wasn’t. It all started in the third week of March. After thinking about it for a long time and sorting things out, I realized that I truly do have feelings for you and that surprised me, because it’s not just a simple “I like you.” My feelings have been growing the more I get to know you. I think about you all the time, and talking to you has me kicking my feet. It’s not just the company that I’m starting to want I also want to know you more, like your favorite flower, the things you like, and everything in between.</p>
+        <p> I was actually afraid of getting rejected, but today I made up my mind. I think it’s better to tell you sooner rather than later, before I start to regret it . Being honest with you feels like the right thing to do. To be honest, one month feels too early to confess I was planning to wait three months but that also felt too early in a way. So I kept waiting for the “right” time, and now I feel like this is it. I just want you to know that I adore you. </p>
+    </div>
+
+    <div class="button">
+ <a href="https://open.spotify.com/track/4EBQ9JamSD7TPpNAtfBhwi?si=71bb7b29ca6d4f56" target="_blank">
+        <img src="Gif/kirby.gif" alt="kirby" width="200" height="200" title="kirby is sturdy">
+        <audio id="mySound" src="Sounds/hi.mp3" preload="auto"></audio>
+    </a>
+    <script>
+        const button = document.querySelector('.button');
+        const sound = document.querySelector('.button audio');
+        let isPlaying = false;
+
+        button.addEventListener('mouseover', () => {
+          if (!isPlaying) {
+            sound.play();
+            isPlaying = true;
+          }
+        });
+        button.addEventListener('mouseout', () => {
+          isPlaying = false;
+        });
+
+      </script>
+
+    </div>
+
+    <div><audio id="clickSound" src="Sounds/clicky.mp3"></audio>
+
+    <script>
+        document.addEventListener('click', function() {
+            document.getElementById('clickSound').play();
+        });
+    </script> </div>
+
+    <div class="cat">
+ <img src="Images/cat.png" alt="cat">
+
+    </div>
+<div class="miski">
+<img src="Images/miski.png" alt="miski">
+</div>
+
+<div class="border">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border2">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border3">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border4">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border5">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border6">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border7">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border8">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border9">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border10">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border11">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border12">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border13">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border14">
+<img src="Images/download__4_-removebg-preview.png" alt="border">    
+
+</div>
+
+<div class="border15">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border16">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border17">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="border18">
+<img src="Images/download__4_-removebg-preview.png" alt="border">
+
+</div>
+
+<div class="corner1"> 
+    <img src="Images/white.png" alt="corners">
+</div>
+
+<div class="corner2">
+<img src="Images/yellow.png" alt="yellow">
+
+</div>
+
+<div class="corner3">
+<img src="Images/blue.png" alt="bleu">
+
+</div>
+
+<div class="corner4">
+    <img src="Images/pink.png" alt="pieu">
+</div>
+
+<div class="nya">
+<img src="Gif/[🩵🍮]-футаж с ньян кэтом.gif" alt="nya">
+</div>
+
+<div class="nya2">
+<img src="Gif/[🩵🍮]-футаж с ньян кэтом.gif" alt="nya">
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
